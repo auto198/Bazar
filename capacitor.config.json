@@ -1,0 +1,8 @@
+{
+  "appId": "com.bazar.list",
+  "appName": "বাজার তালিকা",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#4a3df0"
+  }
+}
